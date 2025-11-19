@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body style="background-color: rgb(253, 245, 213);">
+    <div class="container-fluid">
+        <img src="img/1.jpg" width="100%" class="img-fluid">
+
+       <div class="btn-group">
+        <button type="button" class="btn btn-dark"><a href="index.html">INICIO</a></button>
+        <button type="button" class="btn btn-dark">USARIOS</button>
+        <button type="button" class="btn btn-dark">LOGISTICA</button>
+        <button type="button" class="btn btn-dark">RECURSOS HUMANOS</button>
+        <button type="button" class="btn btn-dark">CONTABILIDAD</button>
+        <button type="button" class="btn btn-dark">ADMINISTRACION</button>
+        <button type="button" class="btn btn-dark">CONFIGURACION</button>
+       </div>
+       <br>
+       <br>
+       <div class="row">
+          <div class="col-md-6">
+            <div class="alert alert-primary alert-dismissible fade show">
+                <button type="button" class="btn-close" data-bs-dimiss="alert"></button>
+                <b>Estudiantes Activos</b> Estudiantes matriculados de forma normal y sus pagos al dia
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="alert alert-warning alert-dismissible fade show">
+                <button type="button" class="btn-close" data-bs-dimiss="alert"></button>
+                <b>Estudiantes con Deudas</b> Existen 12 estudiantes que deden regularizar sus pagos
+            </div>
+          </div>
+       </div>
+       
+       <br>
+       <!-- tabla con bootstrap sin responsive-->
+        <div class="row">
+<div class="col-md-2">
+             <h3>MENU</h3>
+             <div class="d-grid gap-2">
+              <a href="index.html" class="btn btn-primary btn-block">INICIO</a>
+              <a href="#" class="btn btn-primary btn-block">VENTAS <span class="badge bg-danger">1</span></a>
+              <a href="#" class="btn btn-primary btn-block">COMPRAS<span class="badge bg-danger">4</span></a>
+              <a href="#" class="btn btn-primary btn-block">CONFIGURACION<span class="badge bg-danger">7</span></a>
+             </div>
+        </div>
+        <div class="col-md-10">
+            <h3>TABLA CON BOOTSTRAOP CON RESPONSIVE</h3>
+        <div class="table-responsive">
+        <table class="table table-bordered table-hover table-striped">
+            <thead class="table-dark">
+            <tr>
+            <td>NRO</td>
+            <td>ESTUDIANTE</td>
+            <td width="50">CALIFICACION</td>
+            <td width="150">ACCIONES</td>
+            </tr>
+            </thead>
+        <tr>
+            <td>1</td>
+            <td><img src="img/2.jpg" width="60" class="img-thumbnail rounded-circle">JUAN PEREZ</td>
+            <td class="bg-danger text-white text-center">18</td>
+            <td>
+                <A href="#" class="btn btn-warning btn-sm">Editar</A>
+                <A href="#" class="btn btn-danger btn-sm">Eliminar</A>
+            </td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td><img src="img/avatar2.jpg" width="60" class="img-thumbnail rounded-circle">CARLA ORTIZ</td>
+            <td class="text-center">65</td>
+            <td>
+                <A href="#" class="btn btn-warning btn-sm">Editar</A>
+                <A href="#" class="btn btn-danger btn-sm">Eliminar</A>
+            </td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td><img src="img/2.jpg" width="60" class="img-thumbnail rounded-circle">RAMON VALDEZ</td>
+            <td class="text-center">95</td>
+            <td>
+                <A href="#" class="btn btn-warning btn-sm">Editar</A>
+                <A href="#" class="btn btn-danger btn-sm">Eliminar</A>
+            </td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td><img src="img/2.jpg" width="60" class="img-thumbnail rounded-circle">ROGER RAMIREZ</td>
+            <td class="text-center">85</td>
+            <td>
+                <A href="#" class="btn btn-warning btn-sm">Editar</A>
+                <A href="#" class="btn btn-danger btn-sm">Eliminar</A>
+            </td>
+        </tr>
+        </table>
+        </div>
+        </div>
+        </div>
+        
+        
+        <br><br>
+        <div class="row">
+        <div class="col-md-4">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Vero veniam, doloribus praesentium facilis quia voluptas rerum ab consectetur quisquam dolorum officiis neque id fugit et! Dolorum, asperiores. Ipsum, maxime quos!
+        </div>
+        <div class="col-md-4">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Hic reprehenderit, blanditiis praesentium magnam corporis voluptate voluptas molestias maxime facere similique, eius veniam sapiente amet ducimus illo repudiandae illum? Incidunt, asperiores.</div>
+        <div class="col-md-4">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Suscipit asperiores, quisquam commodi nesciunt non pariatur. Pariatur adipisci aspernatur, soluta dolor ipsam iste obcaecati possimus eaque incidunt magni accusantium quam! Id!</div>
+    </div>
+    </div>
+</body>
+</html>
+<script src="js/bootstrap.bundle.min.js"></script>
